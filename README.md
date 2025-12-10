@@ -2,6 +2,9 @@
 
 Period Tracker App.
 
+## UI Kit that we are following
+- [Lunari Figma UI Kit](https://www.figma.com/community/file/1408420347182176856/lunari-period-tracker-app-ui-kit)
+
 ## Getting Started
 
 This project is a starting point for a Flutter application.
